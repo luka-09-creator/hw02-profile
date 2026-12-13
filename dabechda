@@ -1,0 +1,10 @@
+
+=== პროფილის ბარათი ===
+სახელი: ლუკა კუჭაძე | ქალაქი: თბილისი
+ასაკი: 21 | გავლილი ლექციები: 3 | სტუდენტი: true
+სამუშაო გარემო: VS Code
+
+=== ცვლადების ტიპები (typeof) ===
+fullName: string
+completedLectures: number
+isStudent: boolean
